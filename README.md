@@ -21,6 +21,8 @@ For some conferences, outstanding reviewers may also have the opportunity to wai
 -->
 
 ## Current Calls for Reviewers
+- 2026.12.04
+  - *[ICML 2027](https://docs.google.com/forms/d/e/1FAIpQLSd2p4z7uzo3a79PPpRuRj9map2nqd7DdRz2NlCtNIktp5CJfQ/viewform)* [CCF A, CORE A*]
 - 2026.02.06
   - *[Neural Networks for Graphs and Beyond (NN4G+) @ ICANN 2026](https://docs.google.com/forms/d/e/1FAIpQLScsKBhZRjEr1aK0V7Ab1G8pfKobiqZiKOX8MF3wwg639fLfOQ/viewform?pli=1)*
   - *[ACM PEARC 2026](https://docs.google.com/forms/d/e/1FAIpQLSeXvv_OjyEStmu-F-StafwR2K2G3OaZ3hhPIPTpOlFLh7m-9Q/viewform?pli=1)*
